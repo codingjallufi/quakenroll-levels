@@ -1,6 +1,6 @@
 {
-  "id": "S10: Winter Wonder",
-  "name": "Random sunset",
+  "id": "stage_10",
+  "name": "S10: Winter Wonder",
   "length": 5250,
   "theme": {
     "preset": "sunset",
