@@ -1,0 +1,121 @@
+{
+  "id": "stage_1",
+  "name": "S1: Bluegrey Basin",
+  "preset": "bluegrey",
+  "length": 1000,
+  "thumbnailUrl": "thumb.png",
+  "theme": {
+    "preset": "bluegrey",
+    "asciiStyle": "bluegrey"
+  },
+  "colors": {
+    "bg": "#263238",
+    "far": "#37474f",
+    "mid": "#455a64",
+    "near": "#546e7a",
+    "platform": "#90a4ae",
+    "accent": "#38bdf8"
+  },
+  "parallax": {
+    "far": {
+      "imageUrl": "far.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -50
+    },
+    "mid": {
+      "imageUrl": "mid.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -100
+    },
+    "near": {
+      "imageUrl": "near.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -200
+    }
+  },
+  "start": {
+    "x": 80,
+    "y": 295
+  },
+  "goal": {
+    "x": 1110,
+    "y": 250
+  },
+  "platforms": [
+    {
+      "x": -60,
+      "y": 350,
+      "w": 280,
+      "h": 38,
+      "type": "solid"
+    },
+    {
+      "x": 337,
+      "y": 312,
+      "w": 176,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 622,
+      "y": 274,
+      "w": 263,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 970,
+      "y": 274,
+      "w": 240,
+      "h": 42,
+      "type": "goal"
+    }
+  ],
+  "coins": [
+    {
+      "x": 100,
+      "y": 298,
+      "collected": true
+    },
+    {
+      "x": 165,
+      "y": 282,
+      "collected": false
+    },
+    {
+      "x": 425,
+      "y": 262,
+      "collected": false
+    },
+    {
+      "x": 754,
+      "y": 224,
+      "collected": false
+    },
+    {
+      "x": 688,
+      "y": 226,
+      "collected": false
+    },
+    {
+      "x": 827,
+      "y": 226,
+      "collected": false
+    }
+  ],
+  "hazards": [],
+  "folder": "S1 - Bluegrey Basin/",
+  "thumb": "thumb.png"
+}

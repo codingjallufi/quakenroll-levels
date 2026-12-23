@@ -1,0 +1,287 @@
+{
+  "id": "stage_7",
+  "name": "S7: La La Land",
+  "preset": "sunset",
+  "length": 4500,
+  "thumbnailUrl": "thumb.png",
+  "theme": {
+    "preset": "sunset",
+    "asciiStyle": "sunset"
+  },
+  "colors": {
+    "bg": "#2b1025",
+    "far": "#5c1a33",
+    "mid": "#9a3412",
+    "near": "#451a03",
+    "platform": "#fb923c",
+    "accent": "#fde047"
+  },
+  "parallax": {
+    "far": {
+      "imageUrl": "far.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -50
+    },
+    "mid": {
+      "imageUrl": "mid.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -100
+    },
+    "near": {
+      "imageUrl": "near.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -200
+    }
+  },
+  "start": {
+    "x": 80,
+    "y": 295
+  },
+  "goal": {
+    "x": 4780,
+    "y": 279
+  },
+  "platforms": [
+    {
+      "x": -60,
+      "y": 350,
+      "w": 280,
+      "h": 38,
+      "type": "solid"
+    },
+    {
+      "x": 302,
+      "y": 358,
+      "w": 254,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 651,
+      "y": 401,
+      "w": 265,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 1061,
+      "y": 402,
+      "w": 253,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 1439,
+      "y": 377,
+      "w": 208,
+      "h": 34,
+      "type": "quake_boost"
+    },
+    {
+      "x": 1732,
+      "y": 353,
+      "w": 175,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 2034,
+      "y": 370,
+      "w": 286,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 2419,
+      "y": 328,
+      "w": 168,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 2726,
+      "y": 290,
+      "w": 245,
+      "h": 34,
+      "type": "quake_boost"
+    },
+    {
+      "x": 3101,
+      "y": 333,
+      "w": 216,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 3394,
+      "y": 334,
+      "w": 156,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 3672,
+      "y": 309,
+      "w": 213,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 4027,
+      "y": 322,
+      "w": 201,
+      "h": 34,
+      "type": "quake_boost"
+    },
+    {
+      "x": 4299,
+      "y": 303,
+      "w": 256,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 4640,
+      "y": 303,
+      "w": 240,
+      "h": 42,
+      "type": "goal"
+    }
+  ],
+  "coins": [
+    {
+      "x": 100,
+      "y": 298,
+      "collected": true
+    },
+    {
+      "x": 165,
+      "y": 282,
+      "collected": false
+    },
+    {
+      "x": 429,
+      "y": 308,
+      "collected": false
+    },
+    {
+      "x": 784,
+      "y": 351,
+      "collected": false
+    },
+    {
+      "x": 717,
+      "y": 353,
+      "collected": false
+    },
+    {
+      "x": 858,
+      "y": 353,
+      "collected": false
+    },
+    {
+      "x": 1188,
+      "y": 352,
+      "collected": false
+    },
+    {
+      "x": 1820,
+      "y": 303,
+      "collected": false
+    },
+    {
+      "x": 2177,
+      "y": 320,
+      "collected": false
+    },
+    {
+      "x": 3209,
+      "y": 283,
+      "collected": false
+    },
+    {
+      "x": 3155,
+      "y": 285,
+      "collected": false
+    },
+    {
+      "x": 3269,
+      "y": 285,
+      "collected": false
+    },
+    {
+      "x": 3472,
+      "y": 284,
+      "collected": false
+    },
+    {
+      "x": 3779,
+      "y": 259,
+      "collected": false
+    },
+    {
+      "x": 3725,
+      "y": 261,
+      "collected": false
+    },
+    {
+      "x": 3838,
+      "y": 261,
+      "collected": false
+    },
+    {
+      "x": 4128,
+      "y": 236,
+      "collected": false
+    },
+    {
+      "x": 4427,
+      "y": 253,
+      "collected": false
+    },
+    {
+      "x": 4363,
+      "y": 255,
+      "collected": false
+    },
+    {
+      "x": 4499,
+      "y": 255,
+      "collected": false
+    }
+  ],
+  "hazards": [
+    {
+      "x": 444,
+      "y": 342,
+      "w": 24,
+      "h": 16
+    },
+    {
+      "x": 1203,
+      "y": 386,
+      "w": 24,
+      "h": 16
+    },
+    {
+      "x": 2194,
+      "y": 354,
+      "w": 24,
+      "h": 16
+    }
+  ],
+  "folder": "Random sunset (4500)/",
+  "thumb": "thumb.png"
+}

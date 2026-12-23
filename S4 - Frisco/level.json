@@ -1,0 +1,222 @@
+{
+  "id": "stage_4",
+  "name": "S4: Sunset Viaduct",
+  "preset": "sunset",
+  "length": 4000,
+  "thumbnailUrl": "thumb.png",
+  "theme": {
+    "preset": "sunset",
+    "asciiStyle": "sunset"
+  },
+  "colors": {
+    "bg": "#2b1025",
+    "far": "#5c1a33",
+    "mid": "#9a3412",
+    "near": "#451a03",
+    "platform": "#fb923c",
+    "accent": "#fde047"
+  },
+  "parallax": {
+    "far": {
+      "imageUrl": "far.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -50
+    },
+    "mid": {
+      "imageUrl": "mid.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -100
+    },
+    "near": {
+      "imageUrl": "near.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -200
+    }
+  },
+  "start": {
+    "x": 80,
+    "y": 295
+  },
+  "goal": {
+    "x": 4161,
+    "y": 196
+  },
+  "platforms": [
+    {
+      "x": -60,
+      "y": 350,
+      "w": 280,
+      "h": 38,
+      "type": "solid"
+    },
+    {
+      "x": 349,
+      "y": 346,
+      "w": 202,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 655,
+      "y": 320,
+      "w": 278,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 1057,
+      "y": 362,
+      "w": 285,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 1482,
+      "y": 333,
+      "w": 278,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 1858,
+      "y": 295,
+      "w": 185,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 2187,
+      "y": 259,
+      "w": 268,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 2561,
+      "y": 248,
+      "w": 156,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 2812,
+      "y": 245,
+      "w": 197,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 3091,
+      "y": 215,
+      "w": 191,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 3397,
+      "y": 228,
+      "w": 172,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 3660,
+      "y": 200,
+      "w": 276,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 4021,
+      "y": 220,
+      "w": 240,
+      "h": 42,
+      "type": "goal"
+    }
+  ],
+  "coins": [
+    {
+      "x": 100,
+      "y": 298,
+      "collected": true
+    },
+    {
+      "x": 165,
+      "y": 282,
+      "collected": false
+    },
+    {
+      "x": 450,
+      "y": 296,
+      "collected": false
+    },
+    {
+      "x": 794,
+      "y": 270,
+      "collected": false
+    },
+    {
+      "x": 725,
+      "y": 272,
+      "collected": false
+    },
+    {
+      "x": 872,
+      "y": 272,
+      "collected": false
+    },
+    {
+      "x": 1621,
+      "y": 283,
+      "collected": false
+    },
+    {
+      "x": 1951,
+      "y": 245,
+      "collected": false
+    },
+    {
+      "x": 2639,
+      "y": 198,
+      "collected": false
+    },
+    {
+      "x": 3483,
+      "y": 178,
+      "collected": false
+    },
+    {
+      "x": 3798,
+      "y": 150,
+      "collected": false
+    }
+  ],
+  "hazards": [
+    {
+      "x": 462,
+      "y": 330,
+      "w": 24,
+      "h": 16
+    },
+    {
+      "x": 1217,
+      "y": 346,
+      "w": 24,
+      "h": 16
+    }
+  ],
+  "folder": "S4 - Sunset Viaduct/",
+  "thumb": "thumb.png"
+}

@@ -1,0 +1,166 @@
+{
+  "id": "stage_2",
+  "name": "S2: Lightbluegrey Ridge",
+  "preset": "lightbluegray",
+  "length": 2000,
+  "thumbnailUrl": "thumb.png",
+  "theme": {
+    "preset": "lightbluegray",
+    "asciiStyle": "lightbluegray"
+  },
+  "colors": {
+    "bg": "#546e7a",
+    "far": "#607d8b",
+    "mid": "#78909c",
+    "near": "#90a4ae",
+    "platform": "#cfd8dc",
+    "accent": "#fbbf24"
+  },
+  "parallax": {
+    "far": {
+      "imageUrl": "far.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 0,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -50
+    },
+    "mid": {
+      "imageUrl": "mid.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -100
+    },
+    "near": {
+      "imageUrl": "near.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -200
+    }
+  },
+  "start": {
+    "x": 80,
+    "y": 295
+  },
+  "goal": {
+    "x": 1995,
+    "y": 366
+  },
+  "platforms": [
+    {
+      "x": -60,
+      "y": 350,
+      "w": 280,
+      "h": 38,
+      "type": "solid"
+    },
+    {
+      "x": 291,
+      "y": 383,
+      "w": 233,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 615,
+      "y": 408,
+      "w": 284,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 991,
+      "y": 401,
+      "w": 162,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 1247,
+      "y": 423,
+      "w": 167,
+      "h": 34,
+      "type": "quake_boost"
+    },
+    {
+      "x": 1508,
+      "y": 397,
+      "w": 262,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 1855,
+      "y": 390,
+      "w": 240,
+      "h": 42,
+      "type": "goal"
+    }
+  ],
+  "coins": [
+    {
+      "x": 100,
+      "y": 298,
+      "collected": true
+    },
+    {
+      "x": 165,
+      "y": 282,
+      "collected": true
+    },
+    {
+      "x": 408,
+      "y": 333,
+      "collected": false
+    },
+    {
+      "x": 349,
+      "y": 335,
+      "collected": false
+    },
+    {
+      "x": 473,
+      "y": 335,
+      "collected": false
+    },
+    {
+      "x": 757,
+      "y": 358,
+      "collected": false
+    },
+    {
+      "x": 1072,
+      "y": 351,
+      "collected": false
+    }
+  ],
+  "hazards": [
+    {
+      "x": 421,
+      "y": 367,
+      "w": 24,
+      "h": 16
+    },
+    {
+      "x": 774,
+      "y": 392,
+      "w": 24,
+      "h": 16
+    },
+    {
+      "x": 1655,
+      "y": 381,
+      "w": 24,
+      "h": 16
+    }
+  ],
+  "folder": "S2 - Lightbluegrey Ridge/",
+  "thumb": "thumb.png"
+}

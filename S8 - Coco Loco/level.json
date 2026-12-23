@@ -1,0 +1,208 @@
+{
+  "id": "stage_8",
+  "name": "S8: Coco Loco Island",
+  "preset": "midnight",
+  "length": 3500,
+  "thumbnailUrl": "thumb.png",
+  "theme": {
+    "preset": "midnight",
+    "asciiStyle": "midnight"
+  },
+  "colors": {
+    "bg": "#0f172a",
+    "far": "#1e293b",
+    "mid": "#312e81",
+    "near": "#334155",
+    "platform": "#818cf8",
+    "accent": "#38bdf8"
+  },
+  "parallax": {
+    "far": {
+      "imageUrl": "far.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -50
+    },
+    "mid": {
+      "imageUrl": "mid.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -100
+    },
+    "near": {
+      "imageUrl": "near.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -200
+    }
+  },
+  "start": {
+    "x": 80,
+    "y": 295
+  },
+  "goal": {
+    "x": 3487,
+    "y": 366
+  },
+  "platforms": [
+    {
+      "x": -60,
+      "y": 350,
+      "w": 280,
+      "h": 38,
+      "type": "solid"
+    },
+    {
+      "x": 322,
+      "y": 309,
+      "w": 167,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 631,
+      "y": 315,
+      "w": 266,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 1007,
+      "y": 318,
+      "w": 245,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 1396,
+      "y": 355,
+      "w": 246,
+      "h": 34,
+      "type": "quake_boost"
+    },
+    {
+      "x": 1752,
+      "y": 340,
+      "w": 204,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 2087,
+      "y": 379,
+      "w": 232,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 2391,
+      "y": 408,
+      "w": 275,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 2774,
+      "y": 438,
+      "w": 202,
+      "h": 34,
+      "type": "quake_boost"
+    },
+    {
+      "x": 3093,
+      "y": 420,
+      "w": 169,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 3347,
+      "y": 390,
+      "w": 240,
+      "h": 42,
+      "type": "goal"
+    }
+  ],
+  "coins": [
+    {
+      "x": 100,
+      "y": 298,
+      "collected": false
+    },
+    {
+      "x": 165,
+      "y": 282,
+      "collected": false
+    },
+    {
+      "x": 406,
+      "y": 259,
+      "collected": false
+    },
+    {
+      "x": 764,
+      "y": 265,
+      "collected": false
+    },
+    {
+      "x": 698,
+      "y": 267,
+      "collected": false
+    },
+    {
+      "x": 838,
+      "y": 267,
+      "collected": false
+    },
+    {
+      "x": 1130,
+      "y": 268,
+      "collected": false
+    },
+    {
+      "x": 1068,
+      "y": 270,
+      "collected": false
+    },
+    {
+      "x": 1198,
+      "y": 270,
+      "collected": false
+    },
+    {
+      "x": 2203,
+      "y": 329,
+      "collected": false
+    },
+    {
+      "x": 2875,
+      "y": 352,
+      "collected": false
+    }
+  ],
+  "hazards": [
+    {
+      "x": 1144,
+      "y": 302,
+      "w": 24,
+      "h": 16
+    },
+    {
+      "x": 2217,
+      "y": 363,
+      "w": 24,
+      "h": 16
+    }
+  ],
+  "folder": "Random midnight (3500)/",
+  "thumb": "thumb.png"
+}

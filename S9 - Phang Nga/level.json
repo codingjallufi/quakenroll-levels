@@ -1,0 +1,308 @@
+{
+  "id": "Stage_9",
+  "name": "S9: Ratcha Yai",
+  "preset": "forest",
+  "length": 5200,
+  "thumbnailUrl": "thumb.png",
+  "theme": {
+    "preset": "forest",
+    "asciiStyle": "forest"
+  },
+  "colors": {
+    "bg": "#052e16",
+    "far": "#064e3b",
+    "mid": "#065f46",
+    "near": "#14532d",
+    "platform": "#6ee7b7",
+    "accent": "#facc15"
+  },
+  "parallax": {
+    "far": {
+      "imageUrl": "far.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -50
+    },
+    "mid": {
+      "imageUrl": "mid.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -100
+    },
+    "near": {
+      "imageUrl": "near.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 52,
+      "zoom": 1,
+      "offsetX": -200
+    }
+  },
+  "start": {
+    "x": 80,
+    "y": 295
+  },
+  "goal": {
+    "x": 5425,
+    "y": 291
+  },
+  "platforms": [
+    {
+      "x": -60,
+      "y": 350,
+      "w": 280,
+      "h": 38,
+      "type": "solid"
+    },
+    {
+      "x": 355,
+      "y": 338,
+      "w": 247,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 679,
+      "y": 313,
+      "w": 202,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 982,
+      "y": 292,
+      "w": 272,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 1371,
+      "y": 253,
+      "w": 289,
+      "h": 34,
+      "type": "quake_boost"
+    },
+    {
+      "x": 1751,
+      "y": 286,
+      "w": 189,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 2033,
+      "y": 290,
+      "w": 248,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 2391,
+      "y": 248,
+      "w": 192,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 2672,
+      "y": 238,
+      "w": 225,
+      "h": 34,
+      "type": "quake_boost"
+    },
+    {
+      "x": 2994,
+      "y": 276,
+      "w": 206,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 3340,
+      "y": 301,
+      "w": 194,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 3670,
+      "y": 332,
+      "w": 173,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 3962,
+      "y": 345,
+      "w": 155,
+      "h": 34,
+      "type": "quake_boost"
+    },
+    {
+      "x": 4262,
+      "y": 364,
+      "w": 275,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 4646,
+      "y": 327,
+      "w": 174,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 4955,
+      "y": 315,
+      "w": 245,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 5285,
+      "y": 315,
+      "w": 240,
+      "h": 42,
+      "type": "goal"
+    }
+  ],
+  "coins": [
+    {
+      "x": 100,
+      "y": 298,
+      "collected": false
+    },
+    {
+      "x": 165,
+      "y": 282,
+      "collected": false
+    },
+    {
+      "x": 479,
+      "y": 288,
+      "collected": false
+    },
+    {
+      "x": 780,
+      "y": 263,
+      "collected": false
+    },
+    {
+      "x": 1118,
+      "y": 242,
+      "collected": false
+    },
+    {
+      "x": 1050,
+      "y": 244,
+      "collected": false
+    },
+    {
+      "x": 1194,
+      "y": 244,
+      "collected": false
+    },
+    {
+      "x": 1516,
+      "y": 167,
+      "collected": false
+    },
+    {
+      "x": 1443,
+      "y": 205,
+      "collected": false
+    },
+    {
+      "x": 1596,
+      "y": 205,
+      "collected": false
+    },
+    {
+      "x": 1846,
+      "y": 236,
+      "collected": false
+    },
+    {
+      "x": 2157,
+      "y": 240,
+      "collected": false
+    },
+    {
+      "x": 2785,
+      "y": 152,
+      "collected": false
+    },
+    {
+      "x": 2728,
+      "y": 190,
+      "collected": false
+    },
+    {
+      "x": 2848,
+      "y": 190,
+      "collected": false
+    },
+    {
+      "x": 3097,
+      "y": 226,
+      "collected": false
+    },
+    {
+      "x": 4040,
+      "y": 259,
+      "collected": false
+    },
+    {
+      "x": 4733,
+      "y": 277,
+      "collected": false
+    },
+    {
+      "x": 5078,
+      "y": 265,
+      "collected": false
+    }
+  ],
+  "hazards": [
+    {
+      "x": 493,
+      "y": 322,
+      "w": 24,
+      "h": 16
+    },
+    {
+      "x": 792,
+      "y": 297,
+      "w": 24,
+      "h": 16
+    },
+    {
+      "x": 2172,
+      "y": 274,
+      "w": 24,
+      "h": 16
+    },
+    {
+      "x": 3109,
+      "y": 260,
+      "w": 24,
+      "h": 16
+    },
+    {
+      "x": 5092,
+      "y": 299,
+      "w": 24,
+      "h": 16
+    }
+  ],
+  "folder": "Random forest (5200)/",
+  "thumb": "thumb.png"
+}

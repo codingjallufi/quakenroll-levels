@@ -1,0 +1,171 @@
+{
+  "id": "stage_3",
+  "name": "S3: Midnight Quarry",
+  "preset": "midnight",
+  "length": 3000,
+  "thumbnailUrl": "thumb.png",
+  "theme": {
+    "preset": "midnight",
+    "asciiStyle": "midnight"
+  },
+  "colors": {
+    "bg": "#0f172a",
+    "far": "#1e293b",
+    "mid": "#312e81",
+    "near": "#334155",
+    "platform": "#818cf8",
+    "accent": "#38bdf8"
+  },
+  "parallax": {
+    "far": {
+      "imageUrl": "far.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": 0
+    },
+    "mid": {
+      "imageUrl": "mid.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": 0
+    },
+    "near": {
+      "imageUrl": "near.png",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 30,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": 0
+    }
+  },
+  "start": {
+    "x": 80,
+    "y": 295
+  },
+  "goal": {
+    "x": 3260,
+    "y": 361
+  },
+  "platforms": [
+    {
+      "x": -60,
+      "y": 350,
+      "w": 280,
+      "h": 38,
+      "type": "solid"
+    },
+    {
+      "x": 320,
+      "y": 365,
+      "w": 290,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 736,
+      "y": 396,
+      "w": 171,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 1002,
+      "y": 372,
+      "w": 164,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 1286,
+      "y": 345,
+      "w": 236,
+      "h": 34,
+      "type": "quake_boost"
+    },
+    {
+      "x": 1641,
+      "y": 377,
+      "w": 249,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 2002,
+      "y": 334,
+      "w": 256,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 2397,
+      "y": 372,
+      "w": 269,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 2759,
+      "y": 385,
+      "w": 276,
+      "h": 34,
+      "type": "quake_boost"
+    },
+    {
+      "x": 3120,
+      "y": 385,
+      "w": 240,
+      "h": 42,
+      "type": "goal"
+    }
+  ],
+  "coins": [
+    {
+      "x": 100,
+      "y": 298,
+      "collected": true
+    },
+    {
+      "x": 165,
+      "y": 282,
+      "collected": false
+    },
+    {
+      "x": 465,
+      "y": 315,
+      "collected": false
+    },
+    {
+      "x": 393,
+      "y": 317,
+      "collected": false
+    },
+    {
+      "x": 546,
+      "y": 317,
+      "collected": false
+    }
+  ],
+  "hazards": [
+    {
+      "x": 482,
+      "y": 349,
+      "w": 24,
+      "h": 16
+    },
+    {
+      "x": 1780,
+      "y": 361,
+      "w": 24,
+      "h": 16
+    }
+  ],
+  "folder": "S3 - Midnight Quarry/",
+  "thumb": "thumb.png"
+}
