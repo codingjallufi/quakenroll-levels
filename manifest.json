@@ -3,47 +3,47 @@
     {
       "name": "S1 - Tokyo",
       "path": "S1 - Tokyo/level.json",
-      "thumb": "S1 - Tokyo/thumb.png"
+      "thumb": "S1 - Tokyo/thumb.jpg"
     },
     {
       "name": "S2 - Beijing",
       "path": "S2 - Beijing/level.json",
-      "thumb": "S2 - Beijing/thumb.png"
+      "thumb": "S2 - Beijing/thumb.jpg"
     },
     {
       "name": "S3 - Hong Kong",
       "path": "S3 - Hong Kong/level.json",
-      "thumb": "S3 - Hong Kong/thumb.png"
+      "thumb": "S3 - Hong Kong/thumb.jpg"
     },
     {
       "name": "S4 - Frisco",
       "path": "S4 - Frisco/level.json",
-      "thumb": "S4 - Frisco/thumb.png"
+      "thumb": "S4 - Frisco/thumb.jpg"
     },
     {
       "name": "S5 - Paris",
       "path": "S5 - Paris/level.json",
-      "thumb": "S5 - Paris/thumb.png"
+      "thumb": "S5 - Paris/thumb.jpg"
     },
     {
       "name": "S6 - Phuket",
       "path": "S6 - Phuket/level.json",
-      "thumb": "S6 - Phuket/thumb.png"
+      "thumb": "S6 - Phuket/thumb.jpg"
     },
     {
       "name": "S7 - Los Angeles",
       "path": "S7 - Los Angeles/level.json",
-      "thumb": "S7 - Los Angeles/thumb.png"
+      "thumb": "S7 - Los Angeles/thumb.jpg"
     },
     {
       "name": "S8 - Coco Loco",
       "path": "S8 - Coco Loco/level.json",
-      "thumb": "S8 - Coco Loco/thumb.png"
+      "thumb": "S8 - Coco Loco/thumb.jpg"
     },
     {
       "name": "S9 - Phang Nga",
       "path": "S9 - Phang Nga/level.json",
-      "thumb": "S9 - Phang Nga/thumb.png"
+      "thumb": "S9 - Phang Nga/thumb.jpg"
     }
   ]
 }
