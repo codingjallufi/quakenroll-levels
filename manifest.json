@@ -1,14 +1,14 @@
 {
   "levels": [
     {
-      "name": "S1 - Bluegrey Base",
-      "path": "S1 - Bluegrey Base/level.json",
-      "thumb": "S1 - Bluegrey Base/thumb.png"
+      "name": "S1 - Tokyo",
+      "path": "S1 - Tokyo/level.json",
+      "thumb": "S1 - Tokyo/thumb.png"
     },
     {
-      "name": "S6 - Forest Citadel",
-      "path": "S6 - Forest Citadel/level.json",
-      "thumb": "S6 - Forest Citadel/thumb.png"
+      "name": "S6 - Phuket",
+      "path": "S6 - Phuket/level.json",
+      "thumb": "S6 - Phuket/thumb.png"
     }
   ]
 }
