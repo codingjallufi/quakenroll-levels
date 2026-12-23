@@ -44,6 +44,11 @@
       "name": "S9 - Phang Nga",
       "path": "S9 - Phang Nga/level.json",
       "thumb": "S9 - Phang Nga/thumb.jpg"
+    },
+    {
+      "name": "S10 - Winter Wonder",
+      "path": "S10 - Winter Wonder/level.json",
+      "thumb": "S10 - Winter Wonder/thumb.jpg"
     }
   ]
 }
