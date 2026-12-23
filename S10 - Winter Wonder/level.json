@@ -1,0 +1,407 @@
+{
+  "id": "CUSTOM_1798055946928",
+  "name": "Random sunset",
+  "length": 5250,
+  "theme": {
+    "preset": "sunset",
+    "asciiStyle": "sunset",
+    "bg": "#2b1025",
+    "far": "#5c1a33",
+    "mid": "#9a3412",
+    "near": "#451a03",
+    "platform": "#fb923c",
+    "accent": "#facc15"
+  },
+  "thumbnailUrl": "thumb.jpg",
+  "parallax": {
+    "far": {
+      "type": "image",
+      "imageUrl": "far.jpg",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 40,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -50
+    },
+    "mid": {
+      "type": "image",
+      "imageUrl": "mid.jpg",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 40,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -100
+    },
+    "near": {
+      "type": "image",
+      "imageUrl": "near.jpg",
+      "keyEnabled": true,
+      "keyColor": "#ffffff",
+      "keyTolerance": 40,
+      "verticalPercent": 100,
+      "zoom": 1,
+      "offsetX": -200
+    }
+  },
+  "start": {
+    "x": 80,
+    "y": 314
+  },
+  "goal": {
+    "x": 5482,
+    "y": 376
+  },
+  "platforms": [
+    {
+      "x": -80,
+      "y": 350,
+      "w": 290,
+      "h": 38,
+      "type": "solid"
+    },
+    {
+      "x": 325,
+      "y": 370,
+      "w": 289,
+      "h": 34,
+      "type": "quake_boost"
+    },
+    {
+      "x": 734,
+      "y": 376,
+      "w": 213,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 1048,
+      "y": 331,
+      "w": 249,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 1433,
+      "y": 312,
+      "w": 197,
+      "h": 34,
+      "type": "quake_boost"
+    },
+    {
+      "x": 1710,
+      "y": 350,
+      "w": 266,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 2109,
+      "y": 338,
+      "w": 170,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 2416,
+      "y": 378,
+      "w": 245,
+      "h": 34,
+      "type": "quake_boost"
+    },
+    {
+      "x": 2768,
+      "y": 421,
+      "w": 278,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 3173,
+      "y": 431,
+      "w": 226,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 3542,
+      "y": 440,
+      "w": 279,
+      "h": 34,
+      "type": "quake_boost"
+    },
+    {
+      "x": 3949,
+      "y": 440,
+      "w": 266,
+      "h": 34,
+      "type": "solid"
+    },
+    {
+      "x": 4340,
+      "y": 440,
+      "w": 164,
+      "h": 34,
+      "type": "quake_boost"
+    },
+    {
+      "x": 4633,
+      "y": 440,
+      "w": 248,
+      "h": 34,
+      "type": "quake_boost"
+    },
+    {
+      "x": 5028,
+      "y": 440,
+      "w": 204,
+      "h": 34,
+      "type": "quake_boost"
+    },
+    {
+      "x": 5312,
+      "y": 400,
+      "w": 260,
+      "h": 42,
+      "type": "goal"
+    }
+  ],
+  "coins": [
+    {
+      "x": 353,
+      "y": 330,
+      "collected": false
+    },
+    {
+      "x": 470,
+      "y": 296,
+      "collected": false
+    },
+    {
+      "x": 586,
+      "y": 330,
+      "collected": false
+    },
+    {
+      "x": 762,
+      "y": 336,
+      "collected": false
+    },
+    {
+      "x": 814,
+      "y": 307,
+      "collected": false
+    },
+    {
+      "x": 867,
+      "y": 307,
+      "collected": false
+    },
+    {
+      "x": 919,
+      "y": 336,
+      "collected": false
+    },
+    {
+      "x": 1076,
+      "y": 291,
+      "collected": false
+    },
+    {
+      "x": 1269,
+      "y": 291,
+      "collected": false
+    },
+    {
+      "x": 1461,
+      "y": 272,
+      "collected": false
+    },
+    {
+      "x": 1508,
+      "y": 243,
+      "collected": false
+    },
+    {
+      "x": 1555,
+      "y": 243,
+      "collected": false
+    },
+    {
+      "x": 1602,
+      "y": 272,
+      "collected": false
+    },
+    {
+      "x": 1738,
+      "y": 310,
+      "collected": false
+    },
+    {
+      "x": 1808,
+      "y": 281,
+      "collected": false
+    },
+    {
+      "x": 1878,
+      "y": 281,
+      "collected": false
+    },
+    {
+      "x": 1948,
+      "y": 310,
+      "collected": false
+    },
+    {
+      "x": 2137,
+      "y": 298,
+      "collected": false
+    },
+    {
+      "x": 2175,
+      "y": 269,
+      "collected": false
+    },
+    {
+      "x": 2213,
+      "y": 269,
+      "collected": false
+    },
+    {
+      "x": 2251,
+      "y": 298,
+      "collected": false
+    },
+    {
+      "x": 2444,
+      "y": 338,
+      "collected": false
+    },
+    {
+      "x": 2633,
+      "y": 338,
+      "collected": false
+    },
+    {
+      "x": 2796,
+      "y": 381,
+      "collected": false
+    },
+    {
+      "x": 3018,
+      "y": 381,
+      "collected": false
+    },
+    {
+      "x": 3201,
+      "y": 391,
+      "collected": false
+    },
+    {
+      "x": 3371,
+      "y": 391,
+      "collected": false
+    },
+    {
+      "x": 3570,
+      "y": 400,
+      "collected": false
+    },
+    {
+      "x": 3644,
+      "y": 371,
+      "collected": false
+    },
+    {
+      "x": 3719,
+      "y": 371,
+      "collected": false
+    },
+    {
+      "x": 3793,
+      "y": 400,
+      "collected": false
+    },
+    {
+      "x": 3977,
+      "y": 400,
+      "collected": false
+    },
+    {
+      "x": 4047,
+      "y": 371,
+      "collected": false
+    },
+    {
+      "x": 4117,
+      "y": 371,
+      "collected": false
+    },
+    {
+      "x": 4187,
+      "y": 400,
+      "collected": false
+    },
+    {
+      "x": 4368,
+      "y": 400,
+      "collected": false
+    },
+    {
+      "x": 4476,
+      "y": 400,
+      "collected": false
+    },
+    {
+      "x": 4661,
+      "y": 400,
+      "collected": false
+    },
+    {
+      "x": 4725,
+      "y": 371,
+      "collected": false
+    },
+    {
+      "x": 4789,
+      "y": 371,
+      "collected": false
+    },
+    {
+      "x": 4853,
+      "y": 400,
+      "collected": false
+    },
+    {
+      "x": 5056,
+      "y": 400,
+      "collected": false
+    },
+    {
+      "x": 5204,
+      "y": 400,
+      "collected": false
+    }
+  ],
+  "hazards": [
+    {
+      "x": 829,
+      "y": 360,
+      "w": 24,
+      "h": 16
+    },
+    {
+      "x": 1831,
+      "y": 334,
+      "w": 24,
+      "h": 16
+    },
+    {
+      "x": 4070,
+      "y": 424,
+      "w": 24,
+      "h": 16
+    }
+  ]
+}
